@@ -1,0 +1,115 @@
+index.html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Aplikasi Arsip Surat Bimas Islam Aru</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    input, select, button {
+      padding: 8px;
+      width: 100%;
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      font-size: 14px;
+    }
+    th {
+      background: #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Aplikasi Pengarsipan Surat</h2>
+  <p>Bimas Islam Kabupaten Kepulauan Aru</p>
+</header>
+
+<main>
+
+  <div class="box">
+    <h3>Login</h3>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button>Masuk</button>
+    <p><i>(Versi demo – login aktif menyusul)</i></p>
+  </div>
+
+  <div class="box">
+    <h3>Input Surat</h3>
+    <input type="text" placeholder="Nomor Surat">
+    <select>
+      <option>Surat Masuk</option>
+      <option>Surat Keluar</option>
+    </select>
+    <input type="date">
+    <input type="text" placeholder="Asal Surat">
+    <input type="text" placeholder="Tujuan Surat">
+    <input type="text" placeholder="Perihal">
+    <input type="file">
+    <button>Simpan</button>
+  </div>
+
+  <div class="box">
+    <h3>Agenda Surat</h3>
+    <table>
+      <tr>
+        <th>No</th>
+        <th>Nomor</th>
+        <th>Jenis</th>
+        <th>Tanggal</th>
+        <th>Perihal</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>001/BI/2025</td>
+        <td>Masuk</td>
+        <td>2025-01-05</td>
+        <td>Undangan Rapat</td>
+      </tr>
+    </table>
+  </div>
+
+</main>
+
+</body>
+</html>
